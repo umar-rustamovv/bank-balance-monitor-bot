@@ -1,0 +1,4 @@
+playwright>=1.40
+# Optional but recommended: fresh CA bundle for api.telegram.org on servers
+# with outdated root certificates (bank.py falls back to the system store).
+certifi

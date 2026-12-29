@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+build/
+dist/
+*.egg-info/
+
+# Secrets and local settings (templates: .env.example, credentials.example.json)
+.env
+*.env
+credentials.json
+
+# Runtime state: browser sessions, seen operations, analytics ledger
+state_*.json
+incoming_state.json
+incoming_state.json.tmp
+operations_ledger.jsonl
+
+# Debug dumps
+debug_*
+query
+*.log
+*.png
+*.html
+
+# Backups and editor leftovers
+*.bak
+*.orig
+.claude/
+.idea/
+.vscode/
